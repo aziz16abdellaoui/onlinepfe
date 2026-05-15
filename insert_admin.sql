@@ -1,0 +1,1 @@
+INSERT INTO users (username,password,role,region,email,active,failed_attempts,locked_until) VALUES ('admin','$2b$12$oI3/WbM5gLVm2N1p0DmD1uH4U3/OjLqanr5acimF7DC7ge57x5EQe','ADMIN','ALL','admin@local',1,0,NULL);
